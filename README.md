@@ -16,6 +16,8 @@ Neuroticism (tendency toward negative emotions)
 
 These traits shape how people behave, feel, and think, making the test a useful tool for self-understanding. The program itself works as intended—it asks all 50 questions, accepts and validates answers, calculates the reverse-coded scores, and prints the final results.
 
+Asking for the user's name right at the start might feel abrupt, but that was an intentional design choice: once someone enters their name, they're psychologically more committed to finishing all 50 questions.
+
 However, the test itself has natural limitations:
 
 People can answer inaccurately due to self-bias.
