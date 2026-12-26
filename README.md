@@ -30,6 +30,8 @@ A 1–5 scale can oversimplify nuance. For example, when asked how often I give 
 
 Even with these imperfections, it's still a fun and informative way to reflect on yourself, as long as you treat the score as an estimate rather than a fixed label.
 
-(This text is also edited by an AI based on my original).
+Tip: Copy and paste your final results into your personal AI assistant for a deeper breakdown.
+
+(This text is also edited by an AI based on my original.)
  
 The AI I used to build this project is Gemini's helium model (low thinking level), Google Search to find the websites about personality testing methods and VS Code's Copilot for small tweaks. 
